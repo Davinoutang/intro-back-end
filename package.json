@@ -1,0 +1,20 @@
+{
+  "name": "intro-back-end",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davinoutang/intro-back-end.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Davinoutang/intro-back-end/issues"
+  },
+  "homepage": "https://github.com/Davinoutang/intro-back-end#readme"
+}
